@@ -1,6 +1,3 @@
-# MECHA LAB 2.0 - 단일 파일 Streamlit 앱
-# GitHub에 main.py와 requirements.txt만 올리면 됩니다.
-# 실제 모터 제어 기능은 아직 없으며 6관절 시뮬레이션만 실행합니다.
 import streamlit as st
 import streamlit.components.v1 as components
 
